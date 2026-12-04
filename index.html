@@ -1,0 +1,797 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Haedham Chung (Hiel) - student portfolio: school journey, volunteering, artwork, family, and baking.">
+    <meta name="author" content="Haedham Chung">
+    <meta name="theme-color" content="#FF6B9D">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Haedham Chung - Portfolio">
+    <meta property="og:description" content="Student portfolio: school journey, volunteering, artwork, family, and baking.">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23FF6B9D'/%3E%3Ctext x='32' y='45' font-family='Poppins,Arial' font-size='36' font-weight='700' fill='%23fff' text-anchor='middle'%3EH%3C/text%3E%3C/svg%3E"><link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&amp;family=Caveat:wght@500;700&amp;display=swap" rel="stylesheet" data-editor-preserved="true">
+    
+    
+    <title>Haedham Chung — Portfolio</title>
+
+
+
+<style>
+:root{
+  --pink:#FF6B9D; --coral:#FF855F; --yellow:#FFC93C; --mint:#2EC4B6;
+  --sky:#3D9BE9; --grape:#7B6CF6; --ink:#3A3335; --cream:#FFF9F0;
+  --card:#FFFFFF; --soft:#FFEAF1;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:'Poppins',sans-serif;background:var(--cream);color:var(--ink);line-height:1.65;overflow-x:hidden;}
+img{display:block;max-width:100%;}
+.wrap{max-width:1080px;margin:0 auto;padding:0 28px;}
+h2.sec-title{font-size:44px;font-weight:800;letter-spacing:-.5px;}
+.caveat{font-family:'Caveat',cursive;font-weight:700;}
+
+/* ---------- nav ---------- */
+nav{position:fixed;top:0;left:0;right:0;z-index:99;background:rgba(255,249,240,.92);backdrop-filter:blur(10px);border-bottom:2px solid #FFE3ED;}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;}
+.brand{font-weight:800;font-size:18px;color:var(--pink);text-decoration:none;}
+.brand span{color:var(--ink);}
+nav ul{display:flex;gap:20px;list-style:none;flex-wrap:wrap;}
+nav a.nl{font-size:13px;font-weight:600;color:var(--ink);text-decoration:none;padding:6px 2px;border-bottom:3px solid transparent;}
+nav a.nl:hover{color:var(--pink);border-bottom:3px solid var(--yellow);}
+
+/* ---------- hero ---------- */
+header{position:relative;padding:130px 0 80px;background:
+  radial-gradient(circle at 12% 18%, rgba(255,201,60,.35) 0 120px, transparent 130px),
+  radial-gradient(circle at 88% 12%, rgba(255,107,157,.28) 0 140px, transparent 150px),
+  radial-gradient(circle at 80% 85%, rgba(46,196,182,.22) 0 130px, transparent 140px),
+  radial-gradient(circle at 15% 90%, rgba(61,155,233,.20) 0 120px, transparent 130px),
+  var(--cream);}
+.opening{font-family:'Caveat',cursive;font-size:30px;color:var(--grape);transform:rotate(-2deg);margin-bottom:6px;}
+h1.hero{font-size:clamp(44px,7vw,76px);font-weight:800;line-height:1.05;letter-spacing:-1.5px;}
+h1 .hl{color:var(--pink);position:relative;white-space:nowrap;}
+h1 .hl svg{position:absolute;left:0;bottom:-10px;width:100%;}
+.hero-sub{margin-top:22px;font-size:19px;max-width:560px;color:#6B5E64;}
+.hero-sub b{color:var(--coral);}
+.hero-flex{display:flex;gap:48px;align-items:center;}
+.hero-flex>div:first-child{flex:1.1;}
+.hero-photo{flex:1;position:relative;min-width:320px;display:flex;justify-content:center;align-items:flex-start;}
+.hero-photo .frame{background:#fff;padding:14px 14px 50px;border-radius:10px;box-shadow:0 18px 44px rgba(58,51,53,.22);transform:rotate(2.5deg);max-width:430px;width:100%;}
+.hero-photo img{border-radius:6px;width:100%;aspect-ratio:3/4;object-fit:contain;background:#FFF6EE;}
+.hero-photo figcaption{font-family:'Caveat',cursive;font-size:24px;text-align:center;color:#7A6E73;padding-top:10px;}
+.badge-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px;}
+.badge{background:#fff;border:2px solid var(--ink);border-radius:999px;padding:7px 16px;font-size:13px;font-weight:600;box-shadow:3px 3px 0 var(--yellow);}
+.scroll-hint{margin-top:44px;font-family:'Caveat',cursive;font-size:24px;color:var(--mint);}
+
+/* ---------- generic section ---------- */
+section{padding:84px 0;}
+section:nth-of-type(even){background:#FFF3E6;}
+.kicker{display:inline-block;font-family:'Caveat',cursive;font-size:26px;color:#fff;background:var(--mint);padding:2px 18px;border-radius:999px;transform:rotate(-1.5deg);margin-bottom:10px;}
+.kicker.p{background:var(--pink);} .kicker.y{background:var(--yellow);color:var(--ink);} .kicker.b{background:var(--sky);} .kicker.g{background:var(--grape);}
+.lead{margin-top:14px;font-size:17px;max-width:760px;color:#5C5257;}
+
+/* ---------- fact chips ---------- */
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:36px;}
+.fact{background:#fff;border-radius:18px;padding:20px 22px;box-shadow:0 8px 22px rgba(58,51,53,.08);border-top:5px solid var(--pink);}
+.fact:nth-child(2){border-top-color:var(--yellow);}
+.fact:nth-child(3){border-top-color:var(--mint);}
+.fact:nth-child(4){border-top-color:var(--sky);}
+.fact:nth-child(5){border-top-color:var(--grape);}
+.fact h4{font-size:13px;text-transform:uppercase;letter-spacing:1.2px;color:#A0949A;margin-bottom:6px;}
+.fact p{font-weight:600;font-size:16.5px;}
+
+/* ---------- slider ---------- */
+.slider{position:relative;margin-top:34px;}
+.slides{overflow:hidden;border-radius:22px;box-shadow:0 16px 40px rgba(58,51,53,.16);aspect-ratio:4/3;background:#FFF6EE;}
+.slider.small .slides{aspect-ratio:4/3.1;}
+.track{display:flex;transition:transform .5s cubic-bezier(.22,.9,.3,1);will-change:transform;height:100%;}
+.track img{width:100%;flex:0 0 100%;height:100%;object-fit:contain;}
+.slider input{position:absolute;opacity:0;pointer-events:none;}
+label.sl-btn{cursor:pointer;display:flex;align-items:center;justify-content:center;user-select:none;-webkit-user-select:none;}
+label.nx,label.pv{display:none;}
+#jn1:checked ~ .slides .track{transform:translateX(-0%);}
+#jn1:checked ~ .sl-dots .sl-dot[for='jn1']{background:var(--pink);width:26px;border-radius:999px;}
+#jn1:checked ~ .nx-jn1{display:flex;}
+#jn1:checked ~ .pv-jn1{display:flex;}
+#jn2:checked ~ .slides .track{transform:translateX(-100%);}
+#jn2:checked ~ .sl-dots .sl-dot[for='jn2']{background:var(--pink);width:26px;border-radius:999px;}
+#jn2:checked ~ .nx-jn2{display:flex;}
+#jn2:checked ~ .pv-jn2{display:flex;}
+#jn3:checked ~ .slides .track{transform:translateX(-200%);}
+#jn3:checked ~ .sl-dots .sl-dot[for='jn3']{background:var(--pink);width:26px;border-radius:999px;}
+#jn3:checked ~ .nx-jn3{display:flex;}
+#jn3:checked ~ .pv-jn3{display:flex;}
+#jn4:checked ~ .slides .track{transform:translateX(-300%);}
+#jn4:checked ~ .sl-dots .sl-dot[for='jn4']{background:var(--pink);width:26px;border-radius:999px;}
+#jn4:checked ~ .nx-jn4{display:flex;}
+#jn4:checked ~ .pv-jn4{display:flex;}
+#jn5:checked ~ .slides .track{transform:translateX(-400%);}
+#jn5:checked ~ .sl-dots .sl-dot[for='jn5']{background:var(--pink);width:26px;border-radius:999px;}
+#jn5:checked ~ .nx-jn5{display:flex;}
+#jn5:checked ~ .pv-jn5{display:flex;}
+#jn6:checked ~ .slides .track{transform:translateX(-500%);}
+#jn6:checked ~ .sl-dots .sl-dot[for='jn6']{background:var(--pink);width:26px;border-radius:999px;}
+#jn6:checked ~ .nx-jn6{display:flex;}
+#jn6:checked ~ .pv-jn6{display:flex;}
+#fm1:checked ~ .slides .track{transform:translateX(-0%);}
+#fm1:checked ~ .sl-dots .sl-dot[for='fm1']{background:var(--pink);width:26px;border-radius:999px;}
+#fm1:checked ~ .nx-fm1{display:flex;}
+#fm1:checked ~ .pv-fm1{display:flex;}
+#fm2:checked ~ .slides .track{transform:translateX(-100%);}
+#fm2:checked ~ .sl-dots .sl-dot[for='fm2']{background:var(--pink);width:26px;border-radius:999px;}
+#fm2:checked ~ .nx-fm2{display:flex;}
+#fm2:checked ~ .pv-fm2{display:flex;}
+#fm3:checked ~ .slides .track{transform:translateX(-200%);}
+#fm3:checked ~ .sl-dots .sl-dot[for='fm3']{background:var(--pink);width:26px;border-radius:999px;}
+#fm3:checked ~ .nx-fm3{display:flex;}
+#fm3:checked ~ .pv-fm3{display:flex;}
+#fm4:checked ~ .slides .track{transform:translateX(-300%);}
+#fm4:checked ~ .sl-dots .sl-dot[for='fm4']{background:var(--pink);width:26px;border-radius:999px;}
+#fm4:checked ~ .nx-fm4{display:flex;}
+#fm4:checked ~ .pv-fm4{display:flex;}
+#fm5:checked ~ .slides .track{transform:translateX(-400%);}
+#fm5:checked ~ .sl-dots .sl-dot[for='fm5']{background:var(--pink);width:26px;border-radius:999px;}
+#fm5:checked ~ .nx-fm5{display:flex;}
+#fm5:checked ~ .pv-fm5{display:flex;}
+#fm6:checked ~ .slides .track{transform:translateX(-500%);}
+#fm6:checked ~ .sl-dots .sl-dot[for='fm6']{background:var(--pink);width:26px;border-radius:999px;}
+#fm6:checked ~ .nx-fm6{display:flex;}
+#fm6:checked ~ .pv-fm6{display:flex;}
+#fm7:checked ~ .slides .track{transform:translateX(-600%);}
+#fm7:checked ~ .sl-dots .sl-dot[for='fm7']{background:var(--pink);width:26px;border-radius:999px;}
+#fm7:checked ~ .nx-fm7{display:flex;}
+#fm7:checked ~ .pv-fm7{display:flex;}
+#fm8:checked ~ .slides .track{transform:translateX(-700%);}
+#fm8:checked ~ .sl-dots .sl-dot[for='fm8']{background:var(--pink);width:26px;border-radius:999px;}
+#fm8:checked ~ .nx-fm8{display:flex;}
+#fm8:checked ~ .pv-fm8{display:flex;}
+#fm9:checked ~ .slides .track{transform:translateX(-800%);}
+#fm9:checked ~ .sl-dots .sl-dot[for='fm9']{background:var(--pink);width:26px;border-radius:999px;}
+#fm9:checked ~ .nx-fm9{display:flex;}
+#fm9:checked ~ .pv-fm9{display:flex;}
+#fm10:checked ~ .slides .track{transform:translateX(-900%);}
+#fm10:checked ~ .sl-dots .sl-dot[for='fm10']{background:var(--pink);width:26px;border-radius:999px;}
+#fm10:checked ~ .nx-fm10{display:flex;}
+#fm10:checked ~ .pv-fm10{display:flex;}
+#sv1:checked ~ .slides .track{transform:translateX(-0%);}
+#sv1:checked ~ .sl-dots .sl-dot[for='sv1']{background:var(--pink);width:26px;border-radius:999px;}
+#sv1:checked ~ .nx-sv1{display:flex;}
+#sv1:checked ~ .pv-sv1{display:flex;}
+#sv2:checked ~ .slides .track{transform:translateX(-100%);}
+#sv2:checked ~ .sl-dots .sl-dot[for='sv2']{background:var(--pink);width:26px;border-radius:999px;}
+#sv2:checked ~ .nx-sv2{display:flex;}
+#sv2:checked ~ .pv-sv2{display:flex;}
+#sv3:checked ~ .slides .track{transform:translateX(-200%);}
+#sv3:checked ~ .sl-dots .sl-dot[for='sv3']{background:var(--pink);width:26px;border-radius:999px;}
+#sv3:checked ~ .nx-sv3{display:flex;}
+#sv3:checked ~ .pv-sv3{display:flex;}
+#sv4:checked ~ .slides .track{transform:translateX(-300%);}
+#sv4:checked ~ .sl-dots .sl-dot[for='sv4']{background:var(--pink);width:26px;border-radius:999px;}
+#sv4:checked ~ .nx-sv4{display:flex;}
+#sv4:checked ~ .pv-sv4{display:flex;}
+#sv5:checked ~ .slides .track{transform:translateX(-400%);}
+#sv5:checked ~ .sl-dots .sl-dot[for='sv5']{background:var(--pink);width:26px;border-radius:999px;}
+#sv5:checked ~ .nx-sv5{display:flex;}
+#sv5:checked ~ .pv-sv5{display:flex;}
+#sv6:checked ~ .slides .track{transform:translateX(-500%);}
+#sv6:checked ~ .sl-dots .sl-dot[for='sv6']{background:var(--pink);width:26px;border-radius:999px;}
+#sv6:checked ~ .nx-sv6{display:flex;}
+#sv6:checked ~ .pv-sv6{display:flex;}
+#sv7:checked ~ .slides .track{transform:translateX(-600%);}
+#sv7:checked ~ .sl-dots .sl-dot[for='sv7']{background:var(--pink);width:26px;border-radius:999px;}
+#sv7:checked ~ .nx-sv7{display:flex;}
+#sv7:checked ~ .pv-sv7{display:flex;}
+#sv8:checked ~ .slides .track{transform:translateX(-700%);}
+#sv8:checked ~ .sl-dots .sl-dot[for='sv8']{background:var(--pink);width:26px;border-radius:999px;}
+#sv8:checked ~ .nx-sv8{display:flex;}
+#sv8:checked ~ .pv-sv8{display:flex;}
+#sv9:checked ~ .slides .track{transform:translateX(-800%);}
+#sv9:checked ~ .sl-dots .sl-dot[for='sv9']{background:var(--pink);width:26px;border-radius:999px;}
+#sv9:checked ~ .nx-sv9{display:flex;}
+#sv9:checked ~ .pv-sv9{display:flex;}
+#bk1:checked ~ .slides .track{transform:translateX(-0%);}
+#bk1:checked ~ .sl-dots .sl-dot[for='bk1']{background:var(--pink);width:26px;border-radius:999px;}
+#bk1:checked ~ .nx-bk1{display:flex;}
+#bk1:checked ~ .pv-bk1{display:flex;}
+#bk2:checked ~ .slides .track{transform:translateX(-100%);}
+#bk2:checked ~ .sl-dots .sl-dot[for='bk2']{background:var(--pink);width:26px;border-radius:999px;}
+#bk2:checked ~ .nx-bk2{display:flex;}
+#bk2:checked ~ .pv-bk2{display:flex;}
+#bk3:checked ~ .slides .track{transform:translateX(-200%);}
+#bk3:checked ~ .sl-dots .sl-dot[for='bk3']{background:var(--pink);width:26px;border-radius:999px;}
+#bk3:checked ~ .nx-bk3{display:flex;}
+#bk3:checked ~ .pv-bk3{display:flex;}
+#bk4:checked ~ .slides .track{transform:translateX(-300%);}
+#bk4:checked ~ .sl-dots .sl-dot[for='bk4']{background:var(--pink);width:26px;border-radius:999px;}
+#bk4:checked ~ .nx-bk4{display:flex;}
+#bk4:checked ~ .pv-bk4{display:flex;}
+#bk5:checked ~ .slides .track{transform:translateX(-400%);}
+#bk5:checked ~ .sl-dots .sl-dot[for='bk5']{background:var(--pink);width:26px;border-radius:999px;}
+#bk5:checked ~ .nx-bk5{display:flex;}
+#bk5:checked ~ .pv-bk5{display:flex;}
+#bk6:checked ~ .slides .track{transform:translateX(-500%);}
+#bk6:checked ~ .sl-dots .sl-dot[for='bk6']{background:var(--pink);width:26px;border-radius:999px;}
+#bk6:checked ~ .nx-bk6{display:flex;}
+#bk6:checked ~ .pv-bk6{display:flex;}
+#fr1:checked ~ .slides .track{transform:translateX(-0%);}
+#fr1:checked ~ .sl-dots .sl-dot[for='fr1']{background:var(--pink);width:26px;border-radius:999px;}
+#fr1:checked ~ .nx-fr1{display:flex;}
+#fr1:checked ~ .pv-fr1{display:flex;}
+#fr2:checked ~ .slides .track{transform:translateX(-100%);}
+#fr2:checked ~ .sl-dots .sl-dot[for='fr2']{background:var(--pink);width:26px;border-radius:999px;}
+#fr2:checked ~ .nx-fr2{display:flex;}
+#fr2:checked ~ .pv-fr2{display:flex;}
+#fr3:checked ~ .slides .track{transform:translateX(-200%);}
+#fr3:checked ~ .sl-dots .sl-dot[for='fr3']{background:var(--pink);width:26px;border-radius:999px;}
+#fr3:checked ~ .nx-fr3{display:flex;}
+#fr3:checked ~ .pv-fr3{display:flex;}
+#fr4:checked ~ .slides .track{transform:translateX(-300%);}
+#fr4:checked ~ .sl-dots .sl-dot[for='fr4']{background:var(--pink);width:26px;border-radius:999px;}
+#fr4:checked ~ .nx-fr4{display:flex;}
+#fr4:checked ~ .pv-fr4{display:flex;}
+#fr5:checked ~ .slides .track{transform:translateX(-400%);}
+#fr5:checked ~ .sl-dots .sl-dot[for='fr5']{background:var(--pink);width:26px;border-radius:999px;}
+#fr5:checked ~ .nx-fr5{display:flex;}
+#fr5:checked ~ .pv-fr5{display:flex;}
+#fr6:checked ~ .slides .track{transform:translateX(-500%);}
+#fr6:checked ~ .sl-dots .sl-dot[for='fr6']{background:var(--pink);width:26px;border-radius:999px;}
+#fr6:checked ~ .nx-fr6{display:flex;}
+#fr6:checked ~ .pv-fr6{display:flex;}
+#fr7:checked ~ .slides .track{transform:translateX(-600%);}
+#fr7:checked ~ .sl-dots .sl-dot[for='fr7']{background:var(--pink);width:26px;border-radius:999px;}
+#fr7:checked ~ .nx-fr7{display:flex;}
+#fr7:checked ~ .pv-fr7{display:flex;}
+.sl-btn{position:absolute;top:50%;transform:translateY(-50%);width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;background:#fff;color:var(--ink);font-size:19px;font-weight:700;box-shadow:0 6px 16px rgba(58,51,53,.25);z-index:5;transition:transform .15s;}
+.sl-btn:hover{transform:translateY(-50%) scale(1.12);background:var(--yellow);}
+.sl-prev{left:14px;} .sl-next{right:14px;}
+.sl-dots{display:flex;gap:8px;justify-content:center;margin-top:14px;}
+.sl-dot{width:10px;height:10px;border-radius:50%;background:#E5D8CD;border:none;cursor:pointer;}
+.sl-dot.on{background:var(--pink);width:26px;border-radius:999px;}
+.sl-cap{position:absolute;left:0;right:0;bottom:0;padding:26px 24px 16px;border-radius:0 0 22px 22px;background:linear-gradient(transparent,rgba(30,20,25,.72));color:#fff;font-family:'Caveat',cursive;font-size:24px;}
+/* ---------- timeline ---------- */
+.timeline{position:relative;margin-top:46px;padding-left:34px;}
+.timeline:before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:4px;border-radius:4px;background:linear-gradient(var(--yellow),var(--pink),var(--sky));}
+.stop{position:relative;margin-bottom:44px;}
+.stop:before{content:"";position:absolute;left:-34px;top:6px;width:22px;height:22px;border-radius:50%;background:#fff;border:5px solid var(--pink);}
+.stop:nth-child(2):before{border-color:var(--yellow);}
+.stop:nth-child(3):before{border-color:var(--sky);}
+.stop .years{font-family:'Caveat',cursive;font-size:25px;color:var(--coral);}
+.stop h3{font-size:27px;font-weight:800;}
+.stop .role{display:inline-block;background:var(--soft);color:var(--pink);font-weight:700;font-size:13px;border-radius:999px;padding:4px 14px;margin:8px 0 10px;}
+.stop p{max-width:720px;color:#5C5257;}
+.fay-star{margin-top:14px;background:linear-gradient(120deg,#FFF6D8,#FFE9F0);border:2px dashed var(--pink);border-radius:16px;padding:14px 18px;max-width:720px;font-size:15px;}
+.fay-star b{color:var(--pink);}
+
+/* ---------- family cards ---------- */
+.cast{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;margin-top:40px;}
+.card{background:#fff;border-radius:22px;overflow:hidden;box-shadow:0 10px 28px rgba(58,51,53,.10);transition:transform .2s;}
+.card:hover{transform:translateY(-6px) rotate(.5deg);}
+.card .ph{overflow:hidden;background:#FFF6EE;}
+.card .ph img{width:100%;height:auto;object-fit:contain;}
+.card .bd{padding:20px 22px 24px;}
+.card h3{font-size:20px;font-weight:800;}
+.card .who{font-family:'Caveat',cursive;font-size:22px;color:var(--pink);margin:2px 0 8px;}
+.card p{font-size:14.5px;color:#5C5257;}
+.card p b{color:var(--ink);}
+.tagline{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.5px;background:var(--soft);color:var(--pink);border-radius:999px;padding:3px 12px;margin-bottom:8px;}
+
+/* ---------- service ---------- */
+.service-flex{display:flex;gap:44px;align-items:flex-start;flex-wrap:wrap;margin-top:10px;}
+.service-flex .txt{flex:1;min-width:300px;}
+.service-flex .slider{flex:1.25;min-width:320px;margin-top:0;}
+.svc-quote{background:#fff;border-left:6px solid var(--mint);border-radius:0 16px 16px 0;padding:18px 22px;margin-top:20px;font-size:16px;box-shadow:0 8px 20px rgba(58,51,53,.08);}
+.svc-quote .caveat{font-size:24px;color:var(--mint);}
+
+/* ---------- art ---------- */
+.art-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;margin-top:36px;}
+.art-frame{background:#fff;border-radius:18px;padding:14px;box-shadow:0 10px 26px rgba(58,51,53,.10);}
+.art-frame .ph{border-radius:10px;overflow:hidden;background:var(--cream);}
+.art-frame .ph img{width:100%;display:block;height:auto;object-fit:contain;}
+.art-frame .ph.duo img+img{border-top:3px solid var(--cream);}
+
+/* ---------- maple season hero ---------- */
+.art-hero{display:flex;gap:36px;align-items:flex-start;margin-top:38px;background:linear-gradient(120deg,#FFF3E6,#FFEAF1);border:2px solid var(--pink);border-radius:24px;padding:30px;flex-wrap:wrap;box-shadow:0 14px 34px rgba(255,107,157,.16);}
+.art-hero .ah-frame{flex:1.1;min-width:300px;}
+.art-hero .ah-frame img{width:100%;display:block;height:auto;object-fit:contain;border-radius:12px;background:#fff;}
+.art-hero .ah-frame figcaption{text-align:center;font-size:12px;letter-spacing:1px;text-transform:uppercase;color:#A0949A;padding-top:10px;}
+.art-hero .ah-info{flex:1;min-width:280px;padding-top:8px;}
+.art-hero h3{font-size:32px;font-weight:800;margin-top:8px;}
+.art-hero .med2{font-size:13px;text-transform:uppercase;letter-spacing:1.2px;color:#A0949A;margin-bottom:12px;}
+.art-hero .ah-info p{color:#5C5257;font-size:15.5px;}
+.art-hero .ah-award{margin-top:16px;background:#fff;border:2px dashed var(--yellow);border-radius:14px;padding:12px 16px;font-size:14.5px;}
+.art-frame .bd{padding:14px 8px 8px;text-align:center;}
+.art-frame .bd b{display:block;font-size:16px;font-weight:800;}
+.art-frame .bd .med{display:block;font-size:11px;text-transform:uppercase;letter-spacing:1px;color:#A0949A;margin:3px 0 7px;}
+.art-frame .bd p{font-size:13.5px;color:#5C5257;line-height:1.5;}
+.canva-cta{margin-top:30px;background:linear-gradient(120deg,var(--grape),var(--pink));border-radius:22px;padding:30px 34px;color:#fff;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;box-shadow:0 14px 34px rgba(123,108,246,.35);}
+.canva-cta h3{font-size:24px;font-weight:800;}
+.canva-cta p{opacity:.92;font-size:15px;margin-top:6px;}
+.btn{display:inline-block;background:#fff;color:var(--grape);font-weight:700;font-size:15px;text-decoration:none;padding:13px 26px;border-radius:999px;box-shadow:0 6px 18px rgba(0,0,0,.18);transition:transform .15s;}
+.btn:hover{transform:scale(1.05);}
+
+.facts-hero{margin-top:50px;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));}
+.sub-head{font-size:27px;font-weight:800;margin-top:48px;letter-spacing:-.3px;}
+.sub-head:before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--pink);margin-right:10px;vertical-align:middle;}
+
+/* ---------- print / export page breaks ---------- */
+@media print{
+  nav{position:static;}
+  header{padding-top:30px;}
+  .stop,.card,.art-hero,.art-frame,.svc-quote,.slider{break-inside:avoid;page-break-inside:avoid;}
+  .kicker,h2.sec-title,.sub-head{break-after:avoid;page-break-after:avoid;}
+  section{padding:46px 0;}
+}
+
+/* ---------- footer ---------- */
+footer{background:var(--ink);color:#EFE6E1;padding:64px 0 40px;text-align:center;}
+footer h2{font-size:34px;font-weight:800;color:#fff;}
+footer .caveat{font-size:30px;color:var(--yellow);}
+.contact-chips{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:24px;}
+.chip{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:10px 22px;font-size:14px;}
+.chip b{color:var(--yellow);}
+.credits{margin-top:34px;font-size:12px;opacity:.55;}
+
+@media screen and (max-width:860px){
+  .hero-flex{flex-direction:column;}
+  .hero-photo{width:100%;min-width:0;}
+  .art-hero{padding:20px;}
+  h2.sec-title{font-size:34px;}
+  nav ul{display:none;}
+}
+</style>
+  <style></style></head>
+  <body>
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top">HIEL<span> Chung</span></a>
+    <ul>
+      <li><a class="nl" href="#journey">Journey</a></li>
+      <li><a class="nl" href="#service">Service</a></li>
+      <li><a class="nl" href="#art">Art</a></li>
+      <li><a class="nl" href="#family">Family</a></li>
+      <li><a class="nl" href="#offscreen">After Class</a></li>
+    </ul>
+  </div>
+</nav>
+
+
+<header id="top">
+  <div class="wrap hero-flex">
+    <div>
+
+      <h1 class="hero">Hi! I'm <span class="hl">Haedham
+        <svg viewBox="0 0 220 14" preserveAspectRatio="none"><path d="M3 10 Q 40 2, 75 8 T 145 7 T 217 6" fill="none" stroke="#FFC93C" stroke-width="6" stroke-linecap="round"></path></svg>
+      </span> Chung.</h1>
+            <p class="hero-sub">I was born in Seoul, grew up in Korea and Canada, and go to boarding school in Pennsylvania now. Everyone calls me <b>Hiel</b>.</p>
+      <div class="badge-row">
+        <span class="badge">🇰🇷 Seoul, Korea</span>
+        <span class="badge">🌏 Grew up in Korea &amp; Canada</span>
+        <span class="badge">🏫 Fay School → Perkiomen School</span>
+        <span class="badge">🔬 Physics · 📜 History · 📖 English</span>
+      </div>
+      <div class="scroll-hint">scroll down ⬇️</div>
+    </div>
+    <div class="hero-photo">
+      <figure class="frame">
+        <img src="images/photo-01.jpg" alt="Hiel standing in front of the Fay School sign with her little brother">
+        <figcaption>Fay School, Southborough, Massachusetts</figcaption>
+      </figure>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="facts facts-hero">
+      <div class="fact"><h4>Born</h4><p>March 21, 2012 · Seoul, Korea</p></div>
+      <div class="fact"><h4>Favorite Subjects</h4><p>Physics · History · English</p></div>
+      <div class="fact"><h4>This Year's Classes</h4><p>Physics · World History · Geometry · English · Spanish 2</p></div>
+    </div>
+  </div>
+</header>
+
+
+<section id="journey">
+  <div class="wrap">
+    <span class="kick kicker">three schools</span>
+    <h2 class="sec-title">My Journey So Far</h2>
+          <p class="lead">I was born in Seoul, grew up in Korea and Canada, and went on to boarding school in the U.S.</p>
+
+    <div class="timeline">
+      <div class="stop">
+        <div class="years">2020 – 2024</div>
+        <h3>Falgarwood Public School — Ontario, Canada 🇨🇦</h3>
+        <span class="role">Elementary school</span>
+        <p>I went to elementary school in Ontario. That's where I learned English and made my first close friends.</p>
+      </div>
+
+      <div class="stop">
+        <div class="years">2024 – 2025</div>
+        <h3>Fay School — Southborough, Massachusetts 🇺🇸</h3>
+        <span class="role">First boarding school</span>
+        <p>Fay was my first boarding school. I moved into a dorm, met people from a lot of different places, and joined Track and Field. I also played flute in the school orchestra.</p>
+        <div class="slider small">
+  <input type="radio" id="jn1" name="jn" checked="">
+  <input type="radio" id="jn2" name="jn">
+  <input type="radio" id="jn3" name="jn">
+  <input type="radio" id="jn4" name="jn">
+  <input type="radio" id="jn5" name="jn">
+  <input type="radio" id="jn6" name="jn">
+  <div class="slides"><div class="track">
+    <img src="images/photo-02.jpg" alt="Track meet at Fay">
+    <img src="images/photo-03.jpg" alt="Track and field">
+    <img src="images/photo-04.jpg" alt="Track and field">
+    <img src="images/photo-05.jpg" alt="Fay School campus">
+    <img src="images/photo-06.jpg" alt="Orchestra concert at Fay">
+    <img src="images/photo-07.jpg" alt="Orchestra concert at Fay">
+  </div></div>
+  <label class="sl-btn sl-next nx nx-jn1" for="jn2" aria-label="next">›</label>
+  <label class="sl-btn sl-next nx nx-jn2" for="jn3" aria-label="next">›</label>
+  <label class="sl-btn sl-next nx nx-jn3" for="jn4" aria-label="next">›</label>
+  <label class="sl-btn sl-next nx nx-jn4" for="jn5" aria-label="next">›</label>
+  <label class="sl-btn sl-next nx nx-jn5" for="jn6" aria-label="next">›</label>
+  <label class="sl-btn sl-next nx nx-jn6" for="jn1" aria-label="next">›</label>
+  <label class="sl-btn sl-prev pv pv-jn1" for="jn6" aria-label="previous">‹</label>
+  <label class="sl-btn sl-prev pv pv-jn2" for="jn1" aria-label="previous">‹</label>
+  <label class="sl-btn sl-prev pv pv-jn3" for="jn2" aria-label="previous">‹</label>
+  <label class="sl-btn sl-prev pv pv-jn4" for="jn3" aria-label="previous">‹</label>
+  <label class="sl-btn sl-prev pv pv-jn5" for="jn4" aria-label="previous">‹</label>
+  <label class="sl-btn sl-prev pv pv-jn6" for="jn5" aria-label="previous">‹</label>
+  <div class="sl-dots">
+    <label class="sl-dot" for="jn1" aria-label="slide 1"></label>
+    <label class="sl-dot" for="jn2" aria-label="slide 2"></label>
+    <label class="sl-dot" for="jn3" aria-label="slide 3"></label>
+    <label class="sl-dot" for="jn4" aria-label="slide 4"></label>
+    <label class="sl-dot" for="jn5" aria-label="slide 5"></label>
+    <label class="sl-dot" for="jn6" aria-label="slide 6"></label>
+  </div>
+  <div class="sl-cap">Fay School: track meets, campus, and orchestra concerts</div>
+</div>
+      </div>
+
+      <div class="stop">
+        <div class="years">2025 – present</div>
+        <h3>Perkiomen School — Pennsburg, Pennsylvania 🇺🇸</h3>
+        <span class="role">Current school</span>
+        <p>I'm at Perkiomen now, taking Physics, World History, Geometry, English, and Spanish 2. Algebra II and French are next year, and physics is the class I look forward to most.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="service">
+  <div class="wrap">
+    <span class="kick kicker b">English tutoring</span>
+    <h2 class="sec-title">Volunteering at Hana Vision</h2>
+    <div class="service-flex">
+      <div class="txt">
+        <p style="margin-top:18px">This past summer I volunteered as an <b>English tutor for North Korean refugee students at Hana Vision Church</b>. We worked on speaking, writing, reading, and listening, one lesson at a time.</p>
+        <p style="margin-top:14px">I signed up expecting it to be simple. Some weeks the lesson fell apart and we just talked. Showing up every week turned out to matter more than having a good plan.</p>
+        <div class="svc-quote">
+          <span class="caveat">"Okay, one more page — then we play a game."</span><br>
+          — me, most sessions
+        </div>
+      </div>
+      <div class="slider small">
+  <input type="radio" id="sv1" name="sv" checked="">
+  <input type="radio" id="sv2" name="sv">
+  <input type="radio" id="sv3" name="sv">
+  <input type="radio" id="sv4" name="sv">
+  <input type="radio" id="sv5" name="sv">
+  <input type="radio" id="sv6" name="sv">
+  <input type="radio" id="sv7" name="sv">
+  <input type="radio" id="sv8" name="sv">
+  <input type="radio" id="sv9" name="sv">
+  <div class="slides"><div class="track">
+    <img src="images/photo-08.jpg" alt="Tutoring session">
+    <img src="images/photo-09.jpg" alt="Tutoring session">
+    <img src="images/photo-10.jpg" alt="Classroom at Hana Vision">
+    <img src="images/photo-11.jpg" alt="Volunteer teaching">
+    <img src="images/photo-12.jpg" alt="Working with students">
+    <img src="images/photo-13.jpg" alt="Classroom">
+    <img src="images/photo-14.jpg" alt="Classroom activities">
+    <img src="images/photo-15.jpg" alt="Classroom activities">
+    <img src="images/photo-16.jpg" alt="Arriving at Hana Vision School">
+  </div></div>
+  <label class="sl-btn sl-next nx nx-sv1" for="sv2" aria-label="next">›</label>
+  <label class="sl-btn sl-next nx nx-sv2" for="sv3" aria-label="next">›</label>
+  <label class="sl-btn sl-next nx nx-sv3" for="sv4" aria-label="next">›</label>
+  <label class="sl-btn sl-next nx nx-sv4" for="sv5" aria-label="next">›</label>
+  <label class="sl-btn sl-next nx nx-sv5" for="sv6" aria-label="next">›</label>
+  <label class="sl-btn sl-next nx nx-sv6" for="sv7" aria-label="next">›</label>
+  <label class="sl-btn sl-next nx nx-sv7" for="sv8" aria-label="next">›</label>
+  <label class="sl-btn sl-next nx nx-sv8" for="sv9" aria-label="next">›</label>
+  <label class="sl-btn sl-next nx nx-sv9" for="sv1" aria-label="next">›</label>
+  <label class="sl-btn sl-prev pv pv-sv1" for="sv9" aria-label="previous">‹</label>
+  <label class="sl-btn sl-prev pv pv-sv2" for="sv1" aria-label="previous">‹</label>
+  <label class="sl-btn sl-prev pv pv-sv3" for="sv2" aria-label="previous">‹</label>
+  <label class="sl-btn sl-prev pv pv-sv4" for="sv3" aria-label="previous">‹</label>
+  <label class="sl-btn sl-prev pv pv-sv5" for="sv4" aria-label="previous">‹</label>
+  <label class="sl-btn sl-prev pv pv-sv6" for="sv5" aria-label="previous">‹</label>
+  <label class="sl-btn sl-prev pv pv-sv7" for="sv6" aria-label="previous">‹</label>
+  <label class="sl-btn sl-prev pv pv-sv8" for="sv7" aria-label="previous">‹</label>
+  <label class="sl-btn sl-prev pv pv-sv9" for="sv8" aria-label="previous">‹</label>
+  <div class="sl-dots">
+    <label class="sl-dot" for="sv1" aria-label="slide 1"></label>
+    <label class="sl-dot" for="sv2" aria-label="slide 2"></label>
+    <label class="sl-dot" for="sv3" aria-label="slide 3"></label>
+    <label class="sl-dot" for="sv4" aria-label="slide 4"></label>
+    <label class="sl-dot" for="sv5" aria-label="slide 5"></label>
+    <label class="sl-dot" for="sv6" aria-label="slide 6"></label>
+    <label class="sl-dot" for="sv7" aria-label="slide 7"></label>
+    <label class="sl-dot" for="sv8" aria-label="slide 8"></label>
+    <label class="sl-dot" for="sv9" aria-label="slide 9"></label>
+  </div>
+  <div class="sl-cap">summer 2026 · English tutoring for North Korean refugee students</div>
+</div>
+    </div>
+  </div>
+</section>
+<section id="art">
+  <div class="wrap">
+    <span class="kick kicker">watercolor · acrylic · mixed media</span>
+    <h2 class="sec-title">The Art Room</h2>
+    <p class="lead">I draw and paint in my free time, mostly in watercolor and acrylic. The pieces below are the ones I kept.</p>
+          <div class="art-hero">
+            <div class="ah-frame">
+              <img src="images/photo-17.jpg" alt="Maple Season — award-winning watercolor of cardinals and maple sugaring">
+              <figcaption>Maple Season — full view</figcaption>
+            </div>
+            <div class="ah-info">
+              <span class="tagline">AWARD</span>
+              <h3>Maple Season</h3>
+              <p class="med2">Watercolor &amp; colored pencil</p>
+              <p>Two cardinals at a sap bucket, with the sugaring-off boiling in the grove behind them. Painted from memory.</p>
+                    <div class="ah-award">🏅 <b>1st Place — Première Place</b><br>
+                      <span style="display:block;margin-top:6px">French-language art contest · song-inspired painting, made at age 10</span>
+                      <span style="display:block;margin-top:6px">Entered as <b>« Le sirop d'érable précieux »</b> — “Precious Maple Syrup”</span>
+                      <span style="display:block;margin-top:6px">Chosen song: <b>« Dans l'eau-de-vie de l'arbre »</b> — Le Vent du Nord (<i>album 20 printemps</i>, 2022)</span>
+                      <span style="display:block;margin-top:8px;font-style:italic;color:#6B5E64">“I chose this song because I believe the message is important. Indigenous people make maple syrup, and maple syrup is important to them.”</span>
+                    </div>
+            </div>
+          </div>
+          <div class="art-grid">
+      <div class="art-frame">
+        <div class="ph"><img src="images/photo-18.jpg" alt="Watercolor of a strawberry shortcake slice"></div>
+        <div class="bd"><b>Strawberry Shortcake</b><span class="med">Watercolor · Colored pencil</span><p>My favorite dessert, which is the only reason I painted it.</p></div>
+      </div>
+      <div class="art-frame">
+        <div class="ph"><img src="images/photo-19.jpg" alt="Painting of children in a snowball fight"></div>
+        <div class="bd"><b>Snow Day</b><span class="med">Acrylic · Gouache</span><p>A snowball fight at recess, painted flat and loud on purpose.</p></div>
+      </div>
+            <div class="art-frame">
+              <div class="ph duo">
+          <img src="images/photo-20.jpg" alt="Mixed media beach diorama, side view">
+          <img src="images/photo-21.jpg" alt="Mixed media beach diorama, top view">
+        </div>
+        <div class="bd"><b>Beach Day</b><span class="med">Mixed media · 3D diorama</span><p>Sculpted sand, a paper umbrella, and a clay dolphin.</p></div>
+      </div>
+      <div class="art-frame">
+        <div class="ph"><img src="images/photo-22.jpg" alt="Acrylic painting of the northern lights"></div>
+        <div class="bd"><b>Northern Lights</b><span class="med">Acrylic</span><p>Dry-brushed ridges, stars flicked off the brush.</p></div>
+      </div>
+      <div class="art-frame">
+        <div class="ph"><img src="images/photo-23.jpg" alt="Painting of patbingsu shaved ice"></div>
+        <div class="bd"><b>Patbingsu</b><span class="med">Acrylic</span><p>Korean shaved ice with red bean and rice cake, painted in thick layers.</p></div>
+      </div>
+    </div>
+
+  </div>
+</section>
+<section id="family">
+  <div class="wrap">
+    <span class="kick kicker p">Seoul, Korea</span>
+    <h2 class="sec-title">My Family</h2>
+    <p class="lead">There are five of us: my parents, my older sister Lael, my younger brother Henry, and me. We live in Apgujeong, Seoul. They're also the reason the distance from home doesn't feel that far.</p>
+
+    <div class="cast">
+      <div class="card">
+        <div class="ph"><img src="images/photo-24.jpg" alt="The Chung family"></div>
+        <div class="bd"><span class="tagline">THE FIVE OF US</span><h3>The Chungs</h3>
+        <p>I don't say it enough, but so much of who I am comes from the love they've given me.</p></div>
+      </div>
+      <div class="card">
+        <div class="bd" style="height:100%">
+          <span class="tagline">DAD</span>
+          <h3>Dad — Jimmy Chung</h3>
+          <div class="who">Syracuse University · B.A. 2003</div>
+          <p>Avon Old Farms School, then Syracuse. He's a Director at <b>Samsung Electronics</b>.</p>
+          <p style="margin-top:12px">He leaves before I'm awake and is on calls most of the day, but he doesn't bring the stress home. He speaks both English and Korean, so we just talk in whichever language feels more comfortable at the moment. He also finds every good restaurant we eat at.</p>
+          <p style="margin-top:12px">He stays calm when things go wrong. That's the part I'm still trying to learn.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="bd" style="height:100%">
+          <span class="tagline">MOM</span>
+          <h3>Mom — Inhwa Park</h3>
+          <div class="who">Fay School → Miss Porter's School<br>Cornell University · B.A. 2006</div>
+          <p>She went to Fay School and Miss Porter's School, then Cornell. When I'm having a hard time, she's the first person I turn to. I can tell her exactly how I feel, and talking things through with her helps me figure out what to do next.</p>
+            <p style="margin-top:12px">She cares more about how I work than what I score. When a grade is below expectations, she asks what I learned and what I'd do differently. She's taught me that good habits start with the little things we do every day.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="bd" style="height:100%">
+          <span class="tagline">BIG SISTER</span>
+          <h3>Big Sister — Lael Chung</h3>
+          <div class="who">Fay School<br>St. Mark's School, Southborough</div>
+                <p>Lael is not only my older sister but also one of my closest friends. I love spending time with her, sharing little stories about our day, and laughing over the smallest things. No matter where life takes us, I hope we will always stay as close as we are now.</p>
+        </div>
+      </div>
+      <div class="card">
+        <div class="bd" style="height:100%">
+          <span class="tagline">LITTLE BROTHER</span>
+          <h3>Little Brother — Henry Chung</h3>
+          <div class="who">Born 2021 · Chief Chaos Officer</div>
+          <p>The youngest, and he knows it. Henry provides sound effects, dance breaks, and interruptions at exactly the wrong moment.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="slider">
+  <input type="radio" id="fm1" name="fm" checked="">
+  <input type="radio" id="fm2" name="fm">
+  <input type="radio" id="fm3" name="fm">
+  <input type="radio" id="fm4" name="fm">
+  <input type="radio" id="fm5" name="fm">
+  <input type="radio" id="fm6" name="fm">
+  <input type="radio" id="fm7" name="fm">
+  <input type="radio" id="fm8" name="fm">
+  <input type="radio" id="fm9" name="fm">
+  <input type="radio" id="fm10" name="fm">
+  <div class="slides"><div class="track">
+    <img src="images/photo-25.jpg" alt="Family dinner out">
+    <img src="images/photo-26.jpg" alt="Family celebration">
+    <img src="images/photo-27.jpg" alt="Family time">
+    <img src="images/photo-28.jpg" alt="Family time">
+    <img src="images/photo-29.jpg" alt="Family time">
+    <img src="images/photo-30.jpg" alt="With Mom and Dad">
+    <img src="images/photo-31.jpg" alt="Lael and Henry at the park">
+    <img src="images/photo-32.jpg" alt="A weekend at the farm">
+    <img src="images/photo-33.jpg" alt="Harvesting peanuts">
+    <img src="images/photo-34.jpg" alt="Sweet potato harvest">
+  </div></div>
+  <label class="sl-btn sl-next nx nx-fm1" for="fm2" aria-label="next">›</label>
+  <label class="sl-btn sl-next nx nx-fm2" for="fm3" aria-label="next">›</label>
+  <label class="sl-btn sl-next nx nx-fm3" for="fm4" aria-label="next">›</label>
+  <label class="sl-btn sl-next nx nx-fm4" for="fm5" aria-label="next">›</label>
+  <label class="sl-btn sl-next nx nx-fm5" for="fm6" aria-label="next">›</label>
+  <label class="sl-btn sl-next nx nx-fm6" for="fm7" aria-label="next">›</label>
+  <label class="sl-btn sl-next nx nx-fm7" for="fm8" aria-label="next">›</label>
+  <label class="sl-btn sl-next nx nx-fm8" for="fm9" aria-label="next">›</label>
+  <label class="sl-btn sl-next nx nx-fm9" for="fm10" aria-label="next">›</label>
+  <label class="sl-btn sl-next nx nx-fm10" for="fm1" aria-label="next">›</label>
+  <label class="sl-btn sl-prev pv pv-fm1" for="fm10" aria-label="previous">‹</label>
+  <label class="sl-btn sl-prev pv pv-fm2" for="fm1" aria-label="previous">‹</label>
+  <label class="sl-btn sl-prev pv pv-fm3" for="fm2" aria-label="previous">‹</label>
+  <label class="sl-btn sl-prev pv pv-fm4" for="fm3" aria-label="previous">‹</label>
+  <label class="sl-btn sl-prev pv pv-fm5" for="fm4" aria-label="previous">‹</label>
+  <label class="sl-btn sl-prev pv pv-fm6" for="fm5" aria-label="previous">‹</label>
+  <label class="sl-btn sl-prev pv pv-fm7" for="fm6" aria-label="previous">‹</label>
+  <label class="sl-btn sl-prev pv pv-fm8" for="fm7" aria-label="previous">‹</label>
+  <label class="sl-btn sl-prev pv pv-fm9" for="fm8" aria-label="previous">‹</label>
+  <label class="sl-btn sl-prev pv pv-fm10" for="fm9" aria-label="previous">‹</label>
+  <div class="sl-dots">
+    <label class="sl-dot" for="fm1" aria-label="slide 1"></label>
+    <label class="sl-dot" for="fm2" aria-label="slide 2"></label>
+    <label class="sl-dot" for="fm3" aria-label="slide 3"></label>
+    <label class="sl-dot" for="fm4" aria-label="slide 4"></label>
+    <label class="sl-dot" for="fm5" aria-label="slide 5"></label>
+    <label class="sl-dot" for="fm6" aria-label="slide 6"></label>
+    <label class="sl-dot" for="fm7" aria-label="slide 7"></label>
+    <label class="sl-dot" for="fm8" aria-label="slide 8"></label>
+    <label class="sl-dot" for="fm9" aria-label="slide 9"></label>
+    <label class="sl-dot" for="fm10" aria-label="slide 10"></label>
+  </div>
+  <div class="sl-cap">Where I feel most like myself.</div>
+</div>
+  </div>
+</section>
+
+
+
+<section id="offscreen">
+  <div class="wrap">
+    <span class="kick kicker y">baking &amp; friends</span>
+    <h2 class="sec-title">After Class</h2>
+    <p class="lead" style="margin-top:44px">Beyond my academic journey, I enjoy the simple things in life — baking at home, spending time with family, and making memories with the people I care about.</p>
+
+    <h3 class="sub-head" style="margin-top:44px">Baking</h3>
+    <p class="lead" style="margin-top:10px">Baking is my favorite kind of experiment. My siblings are happy to test the results.</p>
+    <div class="slider">
+  <input type="radio" id="bk1" name="bk" checked="">
+  <input type="radio" id="bk2" name="bk">
+  <input type="radio" id="bk3" name="bk">
+  <input type="radio" id="bk4" name="bk">
+  <input type="radio" id="bk5" name="bk">
+  <input type="radio" id="bk6" name="bk">
+  <div class="slides"><div class="track">
+    <img src="images/photo-35.jpg" alt="Baking with my brother">
+    <img src="images/photo-36.jpg" alt="Mixing the dough">
+    <img src="images/photo-37.jpg" alt="Cookies in the oven">
+    <img src="images/photo-38.jpg" alt="Baking in the kitchen">
+    <img src="images/photo-39.jpg" alt="Fresh from the oven">
+    <img src="images/photo-40.jpg" alt="Whisking">
+  </div></div>
+  <label class="sl-btn sl-next nx nx-bk1" for="bk2" aria-label="next">›</label>
+  <label class="sl-btn sl-next nx nx-bk2" for="bk3" aria-label="next">›</label>
+  <label class="sl-btn sl-next nx nx-bk3" for="bk4" aria-label="next">›</label>
+  <label class="sl-btn sl-next nx nx-bk4" for="bk5" aria-label="next">›</label>
+  <label class="sl-btn sl-next nx nx-bk5" for="bk6" aria-label="next">›</label>
+  <label class="sl-btn sl-next nx nx-bk6" for="bk1" aria-label="next">›</label>
+  <label class="sl-btn sl-prev pv pv-bk1" for="bk6" aria-label="previous">‹</label>
+  <label class="sl-btn sl-prev pv pv-bk2" for="bk1" aria-label="previous">‹</label>
+  <label class="sl-btn sl-prev pv pv-bk3" for="bk2" aria-label="previous">‹</label>
+  <label class="sl-btn sl-prev pv pv-bk4" for="bk3" aria-label="previous">‹</label>
+  <label class="sl-btn sl-prev pv pv-bk5" for="bk4" aria-label="previous">‹</label>
+  <label class="sl-btn sl-prev pv pv-bk6" for="bk5" aria-label="previous">‹</label>
+  <div class="sl-dots">
+    <label class="sl-dot" for="bk1" aria-label="slide 1"></label>
+    <label class="sl-dot" for="bk2" aria-label="slide 2"></label>
+    <label class="sl-dot" for="bk3" aria-label="slide 3"></label>
+    <label class="sl-dot" for="bk4" aria-label="slide 4"></label>
+    <label class="sl-dot" for="bk5" aria-label="slide 5"></label>
+    <label class="sl-dot" for="bk6" aria-label="slide 6"></label>
+  </div>
+  <div class="sl-cap">Making sweet treats and even sweeter memories.</div>
+</div>
+
+    <h3 class="sub-head" style="margin-top:52px">Friends</h3>
+    <p class="lead" style="margin-top:10px">Most of these are from Fay and Perkiomen; a few go back to Canada. We mostly just hang out — movies, parks, whatever's open.</p>
+    <div class="slider">
+  <input type="radio" id="fr1" name="fr" checked="">
+  <input type="radio" id="fr2" name="fr">
+  <input type="radio" id="fr3" name="fr">
+  <input type="radio" id="fr4" name="fr">
+  <input type="radio" id="fr5" name="fr">
+  <input type="radio" id="fr6" name="fr">
+  <input type="radio" id="fr7" name="fr">
+  <div class="slides"><div class="track">
+    <img src="images/photo-41.jpg" alt="With friends">
+    <img src="images/photo-42.jpg" alt="Peace signs">
+    <img src="images/photo-43.jpg" alt="Best friends">
+    <img src="images/photo-44.jpg" alt="Group photo">
+    <img src="images/photo-45.jpg" alt="With friends">
+    <img src="images/photo-46.jpg" alt="Movie night">
+    <img src="images/photo-47.jpg" alt="Evening out with friends">
+  </div></div>
+  <label class="sl-btn sl-next nx nx-fr1" for="fr2" aria-label="next">›</label>
+  <label class="sl-btn sl-next nx nx-fr2" for="fr3" aria-label="next">›</label>
+  <label class="sl-btn sl-next nx nx-fr3" for="fr4" aria-label="next">›</label>
+  <label class="sl-btn sl-next nx nx-fr4" for="fr5" aria-label="next">›</label>
+  <label class="sl-btn sl-next nx nx-fr5" for="fr6" aria-label="next">›</label>
+  <label class="sl-btn sl-next nx nx-fr6" for="fr7" aria-label="next">›</label>
+  <label class="sl-btn sl-next nx nx-fr7" for="fr1" aria-label="next">›</label>
+  <label class="sl-btn sl-prev pv pv-fr1" for="fr7" aria-label="previous">‹</label>
+  <label class="sl-btn sl-prev pv pv-fr2" for="fr1" aria-label="previous">‹</label>
+  <label class="sl-btn sl-prev pv pv-fr3" for="fr2" aria-label="previous">‹</label>
+  <label class="sl-btn sl-prev pv pv-fr4" for="fr3" aria-label="previous">‹</label>
+  <label class="sl-btn sl-prev pv pv-fr5" for="fr4" aria-label="previous">‹</label>
+  <label class="sl-btn sl-prev pv pv-fr6" for="fr5" aria-label="previous">‹</label>
+  <label class="sl-btn sl-prev pv pv-fr7" for="fr6" aria-label="previous">‹</label>
+  <div class="sl-dots">
+    <label class="sl-dot" for="fr1" aria-label="slide 1"></label>
+    <label class="sl-dot" for="fr2" aria-label="slide 2"></label>
+    <label class="sl-dot" for="fr3" aria-label="slide 3"></label>
+    <label class="sl-dot" for="fr4" aria-label="slide 4"></label>
+    <label class="sl-dot" for="fr5" aria-label="slide 5"></label>
+    <label class="sl-dot" for="fr6" aria-label="slide 6"></label>
+    <label class="sl-dot" for="fr7" aria-label="slide 7"></label>
+  </div>
+  <div class="sl-cap">Canada · Fay · Perkiomen</div>
+</div>
+  </div>
+</section>
+
+
+
+
+<footer>
+  <div class="wrap">
+    <div class="caveat">the end (for now)</div>
+    <h2>Thanks for reading.</h2>
+    <p style="margin-top:14px;opacity:.85">If you would like to know more about me, please feel free to email me.</p>
+    <div class="contact-chips">
+      <span class="chip">✉️ <b>Haedhamchung@gmail.com</b></span>
+    </div>
+    <div class="credits">Haedham “Hiel” Chung — Portfolio · Seoul ⇢ Ontario ⇢ Massachusetts ⇢ Pennsylvania</div>
+  </div>
+</footer>
+  
+
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"4edd5f8ec12a48cfa682ab8261b80a79","spa":2}' crossorigin="anonymous"></script>
+</body></html>
